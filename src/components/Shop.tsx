@@ -139,16 +139,21 @@ function Shop() {
   ];
 
   return (
-    <section className="py-20" id="shop">
-      <h3 className="text-3xl text-center">Best Selling Products</h3>
+    <section className="py-20 dark:bg-gray-900" id="shop">
+      <h3 className="text-3xl text-center dark:text-white">
+        Best Selling Products
+      </h3>
       <div className="mt-10 flex justify-center gap-10">
-        <ul className="flex gap-5 bg-gray-200 p-1 rounded-xl cursor-pointer">
+        <ul className="flex gap-5 bg-gray-200 dark:bg-gray-500 p-1 rounded-xl cursor-pointer">
           {categories.map((cat) => (
             <li
               key={cat.value}
               onClick={() => handleClick(cat.value)}
-              className={`px-3 py-1 rounded-xl transition 
-                ${active === cat.value && "bg-white shadow"}`}
+              className={`px-3 py-1 rounded-xl transition dark:text-gray-50
+                ${
+                  active === cat.value &&
+                  "bg-white dark:bg-gray-900 shadow dark:text-white"
+                }`}
             >
               {cat.label}
             </li>
@@ -177,7 +182,12 @@ function Shop() {
             .find((cat) => cat.value === active)
             ?.examples.map((example, idx) => (
               <SwiperSlide key={idx}>
-                <div className="relative flex flex-col items-center justify-center  rounded-xl overflow-hidden bg-white md:shadow  h-96 mb-10">
+                <div
+                  className="relative flex flex-col items-center justify-center 
+                rounded-xl overflow-hidden 
+                bg-white dark:bg-gray-800 
+                md:shadow h-96 mb-10 transition-colors duration-300"
+                >
                   {/* Image */}
                   <div className="relative w-64 h-64">
                     <Image
@@ -190,14 +200,14 @@ function Shop() {
 
                   {/* Content */}
                   <div className="p-4 text-center">
-                    <p className="text-lg font-semibold">
+                    <p className="text-lg font-semibold text-gray-900 dark:text-gray-100">
                       {example.description}
                     </p>
-                    <p className="text-gray-500 mt-1">
+                    <p className="text-gray-500 dark:text-gray-400 mt-1">
                       {categories.find((cat) => cat.value === active)?.label ??
                         "Product"}
                     </p>
-                    <p className="text-xl font-bold text-[#F6973F] mt-2">
+                    <p className="text-xl font-bold text-amber-600 dark:text-amber-400 mt-2">
                       {example.price}
                     </p>
                   </div>

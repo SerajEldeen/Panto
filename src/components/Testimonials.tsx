@@ -54,9 +54,9 @@ const testimonials = [
 
 function Testimonials() {
   return (
-    <section className="my-20 text-center" id="testimonials">
+    <section className="py-20 text-center dark:bg-gray-900" id="testimonials">
       <h3 className="uppercase text-[#F6973F] text-sm">Testimonials</h3>
-      <p className="text-3xl">Our Client Reviews</p>
+      <p className="text-3xl dark:text-white">Our Client Reviews</p>
 
       <div className="mt-12">
         <Swiper
@@ -89,7 +89,7 @@ function Testimonials() {
 
                 {/* Review card */}
                 <div className="absolute inset-0 flex items-center justify-center">
-                  <div className="bg-white shadow-lg rounded-2xl p-6 w-72 text-center">
+                  <div className="bg-white dark:bg-gray-900 shadow-lg rounded-2xl p-6 w-72 text-center">
                     <div className="flex flex-col items-center">
                       <Image
                         src={t.image}
@@ -98,9 +98,13 @@ function Testimonials() {
                         height={80}
                         className="rounded-full"
                       />
-                      <h3 className="mt-4 font-semibold text-lg">{t.name}</h3>
-                      <p className="text-sm text-gray-500">{t.role}</p>
-                      <p className="mt-3 text-gray-700 italic">
+                      <h3 className="mt-4 font-semibold text-lg dark:text-white">
+                        {t.name}
+                      </h3>
+                      <p className="text-sm text-gray-500 dark:text-gray-400">
+                        {t.role}
+                      </p>
+                      <p className="mt-3 text-gray-700 dark:text-gray-300 italic">
                         &quot;{t.review}&quot;
                       </p>
                     </div>

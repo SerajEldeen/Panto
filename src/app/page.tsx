@@ -1,5 +1,5 @@
 import About from "@/components/About";
-import Contact from "@/components/Conact";
+import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 import Hero from "@/components/Hero";
 import Preview from "@/components/Preview";

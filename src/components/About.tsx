@@ -24,10 +24,12 @@ export default function About() {
 
   return (
     <section
-      className="pt-20 flex flex-col items-center justify-center text-center px-6 gap-8"
+      className="pt-20 flex flex-col items-center justify-center text-center px-6 gap-8 bg-white dark:bg-gray-900"
       id="about"
     >
-      <h1 className="text-3xl font-bold">Why Choosing Us</h1>
+      <h1 className="text-3xl font-bold text-black dark:text-white">
+        Why Choosing Us
+      </h1>
 
       {/* Flex container for columns */}
       <div className="flex md:flex-row flex-col items-start justify-center gap-8">
@@ -38,8 +40,10 @@ export default function About() {
               className="flex flex-col gap-3 w-[285px] flex-shrink-0 text-start"
               key={item.label + i}
             >
-              <h3 className="text-xl font-semibold">{item.label}</h3>
-              <p className="text-sm text-gray-600">
+              <h3 className="text-xl dark:text-gray-600 text-black font-semibold">
+                {item.label}
+              </h3>
+              <p className="text-sm text-gray-400">
                 {isExpanded
                   ? item.info
                   : `${item.info.slice(0, previewLength)}...`}
