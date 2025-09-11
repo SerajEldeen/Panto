@@ -4,7 +4,17 @@ import Image from "next/image";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation, Pagination } from "swiper/modules";
 import { useLang } from "@/context/LanguageContext";
+interface Example {
+  image: string;
+  description: string;
+  price: string;
+}
 
+interface Category {
+  label: string;
+  value: string;
+  examples: Example[];
+}
 function Shop() {
   const [active, setActive] = useState<string>("chair");
   const { t, lang } = useLang();
@@ -12,11 +22,13 @@ function Shop() {
     setActive(value);
   };
 
-  const categories = t.shop.categories.map((category: any) => ({
-    label: category.label,
-    value: category.value,
-    examples: category.examples,
-  }));
+  const categories: Category[] = t.shop.categories.map(
+    (category: Category) => ({
+      label: category.label,
+      value: category.value,
+      examples: category.examples,
+    })
+  );
 
   return (
     <section className="py-20 dark:bg-gray-900" id="shop">
@@ -59,7 +71,7 @@ function Shop() {
         >
           {categories
             .find((cat) => cat.value === active)
-            ?.examples.map((example: any, idx: number) => (
+            ?.examples.map((example: Example, idx: number) => (
               <SwiperSlide key={idx}>
                 <div
                   className="relative flex flex-col items-center justify-center 

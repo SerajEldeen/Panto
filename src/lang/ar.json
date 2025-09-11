@@ -171,7 +171,7 @@
         "id": 1,
         "name": "جون دو",
         "role": "المدير التنفيذي، TechVision",
-        "image": "/images/customer-1.png",
+        "image": "/images/customer-1.jpg",
         "review": "خدمة رائعة ودعم مميز. الفريق تجاوز توقعاتنا وساعدنا على الإطلاق في الوقت المحدد!",
         "bg": "/images/review-bg-1.png"
       },
@@ -179,7 +179,7 @@
         "id": 2,
         "name": "سارة سميث",
         "role": "مديرة التسويق، BrightMedia",
-        "image": "/images/customer-2.png",
+        "image": "/images/customer-2.jpg",
         "review": "يهتمون بالعملاء حقاً. التواصل كان سهلاً والنتائج فاقت التوقعات.",
         "bg": "/images/review-bg-2.png"
       },
@@ -187,7 +187,7 @@
         "id": 3,
         "name": "علي حسن",
         "role": "مدير المنتجات، InnovateX",
-        "image": "/images/customer-3.png",
+        "image": "/images/customer-3.jpg",
         "review": "فريق محترف وجودة عالية. منتجنا أصبح أكثر سهولة في الاستخدام من أي وقت مضى!",
         "bg": "/images/review-bg-1.png"
       },
@@ -195,7 +195,7 @@
         "id": 4,
         "name": "ماريا غونزاليس",
         "role": "المؤسسة، GreenLife",
-        "image": "/images/customer-1.png",
+        "image": "/images/customer-4.jpg",
         "review": "العمل معهم كان ممتعاً. فهموا رؤيتنا للعلامة التجارية وقدموا نتائج رائعة.",
         "bg": "/images/review-bg-2.png"
       },
@@ -203,7 +203,7 @@
         "id": 5,
         "name": "ديفيد لي",
         "role": "المدير التقني، Cloudify",
-        "image": "/images/customer-2.png",
+        "image": "/images/customer-5.jpg",
         "review": "سريعون، موثوقون، ومبدعون. التجربة كانت سلسة من البداية للنهاية.",
         "bg": "/images/review-bg-1.png"
       }
@@ -217,7 +217,7 @@
     "sendMessage": "إرسال الرسالة"
   },
   "footer": {
-    "title": "بانتو",
+    "title": "Panto",
     "paragraph": "ميزة الحصول على مساحة عمل معنا هي أننا نوفر لك خدمة مريحة ومرافق متكاملة.",
     "service": {
       "title": "الخدمات",
