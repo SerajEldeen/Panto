@@ -1,36 +1,30 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Panto
 
-## Getting Started
+Panto is a professionally designed Figma landing page template specifically tailored for the furniture, home decor, and interior design niches. Its main goal is to help designers, agencies, and businesses create a polished, modern online presence without starting from scratch. The template features a clean and visually appealing layout that emphasizes product showcasing, brand identity, and user engagement.
 
-First, run the development server:
+It is built using **Next.js**, **TypeScript**, and **Tailwind CSS**, ensuring a modern, responsive, and highly customizable user experience. Additionally, Panto includes light and dark themes and supports both Arabic and English translations, making it suitable for global and regional markets. Ready-made sections like hero banners, product highlights, testimonials, and call-to-action areas make it a time-saving solution for building professional furniture and home-decor landing pages.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- **Multi-language Support**: Panto includes both Arabic and English translations, making it suitable for global or regional markets.
+- **Responsive Design**: Built with Tailwind CSS for a responsive and mobile-friendly layout.
+- **Light and Dark Themes**: Comes with pre-built light and dark versions, allowing designers to quickly switch themes according to branding needs or user preferences.
+- **Smooth Scrolling**: Implemented React Intersection Observer to handle scroll effects and animations.
+- **Routing**: React Router is used for seamless navigation between different sections of the site.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Tech Stack
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Next.js**: A powerful React framework for building fast, server-rendered, and highly optimized user interfaces with seamless routing and performance.
+- **TypeScript**: Adds static type checking to JavaScript, improving code reliability, developer productivity, and maintainability.
+- **Tailwind CSS**: A utility-first CSS framework that enables rapid, responsive, and consistent UI design with minimal custom CSS.
+- **Swiper.js**: A modern library for creating touch-enabled, responsive sliders and interactive carousels in React applications.
+- **React Icon**: A comprehensive collection of customizable icons that can be easily integrated and styled within React projects.
 
-## Learn More
+## Installation
 
-To learn more about Next.js, take a look at the following resources:
+To run this project locally, follow these steps:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/SerajEldeen/Panto.git
+   ```
