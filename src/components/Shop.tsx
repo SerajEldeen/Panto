@@ -3,146 +3,24 @@ import { useState } from "react";
 import Image from "next/image";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation, Pagination } from "swiper/modules";
+import { useLang } from "@/context/LanguageContext";
 
 function Shop() {
   const [active, setActive] = useState<string>("chair");
-
+  const { t, lang } = useLang();
   const handleClick = (value: string) => {
     setActive(value);
   };
 
-  const categories = [
-    {
-      label: "Chair",
-      value: "chair",
-      examples: [
-        {
-          image: "/images/chair1.jpg",
-          price: "$100",
-          description: "A comfortable and stylish chair for your living room.",
-        },
-        {
-          image: "/images/chair2.jpg",
-          price: "$120",
-          description: "Modern ergonomic chair.",
-        },
-        {
-          image: "/images/chair3.jpg",
-          price: "$90",
-          description: "Comfortable office chair.",
-        },
-        {
-          image: "/images/chair4.jpg",
-          price: "$110",
-          description: "Stylish dining chair.",
-        },
-        {
-          image: "/images/chair5.jpg",
-          price: "$130",
-          description: "Elegant lounge chair.",
-        },
-      ],
-    },
-    {
-      label: "Beds",
-      value: "bed",
-      examples: [
-        {
-          image: "/images/bed1.jpg",
-          price: "$400",
-          description: "Queen-sized bed with wooden frame.",
-        },
-        {
-          image: "/images/bed2.jpg",
-          price: "$350",
-          description: "Comfortable double bed with storage.",
-        },
-        {
-          image: "/images/bed3.jpg",
-          price: "$500",
-          description: "Luxury king-size bed with headboard.",
-        },
-        {
-          image: "/images/bed4.jpg",
-          price: "$300",
-          description: "Simple and modern single bed.",
-        },
-        {
-          image: "/images/bed5.jpg",
-          price: "$450",
-          description: "Bed with memory foam mattress.",
-        },
-      ],
-    },
-    {
-      label: "Sofa",
-      value: "sofa",
-      examples: [
-        {
-          image: "/images/sofa1.jpg",
-          price: "$600",
-          description: "Comfortable 3-seater sofa.",
-        },
-        {
-          image: "/images/sofa2.jpg",
-          price: "$750",
-          description: "Modern sectional sofa.",
-        },
-        {
-          image: "/images/sofa3.jpg",
-          price: "$500",
-          description: "Compact 2-seater sofa.",
-        },
-        {
-          image: "/images/sofa4.jpg",
-          price: "$800",
-          description: "Luxury leather sofa.",
-        },
-        {
-          image: "/images/sofa5.jpg",
-          price: "$650",
-          description: "Fabric sofa with cushions.",
-        },
-      ],
-    },
-    {
-      label: "Lamp",
-      value: "lamp",
-      examples: [
-        {
-          image: "/images/lamp1.jpg",
-          price: "$50",
-          description: "Modern desk lamp with adjustable arm.",
-        },
-        {
-          image: "/images/lamp2.jpg",
-          price: "$70",
-          description: "Stylish floor lamp for living room.",
-        },
-        {
-          image: "/images/lamp3.jpg",
-          price: "$40",
-          description: "Bedside table lamp with soft light.",
-        },
-        {
-          image: "/images/lamp4.jpg",
-          price: "$60",
-          description: "LED reading lamp.",
-        },
-        {
-          image: "/images/lamp5.jpg",
-          price: "$55",
-          description: "Decorative hanging lamp.",
-        },
-      ],
-    },
-  ];
+  const categories = t.shop.categories.map((category: any) => ({
+    label: category.label,
+    value: category.value,
+    examples: category.examples,
+  }));
 
   return (
     <section className="py-20 dark:bg-gray-900" id="shop">
-      <h3 className="text-3xl text-center dark:text-white">
-        Best Selling Products
-      </h3>
+      <h3 className="text-3xl text-center dark:text-white">{t.shop.title}</h3>
       <div className="mt-10 flex justify-center gap-10">
         <ul className="flex gap-5 bg-gray-200 dark:bg-gray-500 p-1 rounded-xl cursor-pointer">
           {categories.map((cat) => (
@@ -170,6 +48,7 @@ function Shop() {
           navigation
           pagination={{ clickable: true }}
           className="max-w-5xl mx-auto "
+          dir={lang === "ar" ? "rtl" : "ltr"}
           breakpoints={{
             0: { slidesPerView: 1 },
             640: { slidesPerView: 1 },
@@ -180,7 +59,7 @@ function Shop() {
         >
           {categories
             .find((cat) => cat.value === active)
-            ?.examples.map((example, idx) => (
+            ?.examples.map((example: any, idx: number) => (
               <SwiperSlide key={idx}>
                 <div
                   className="relative flex flex-col items-center justify-center 

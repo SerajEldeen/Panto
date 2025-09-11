@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
+import { LangProvider } from "@/context/LanguageContext";
 
 export const metadata: Metadata = {
   title: "Panto-Landing-Page",
@@ -13,10 +14,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="dark">
+    <html lang="en" dir="ltr" suppressHydrationWarning className="dark">
       <body>
-        <Navbar />
-        {children}
+        <LangProvider>
+          <Navbar />
+          {children}
+        </LangProvider>
       </body>
     </html>
   );

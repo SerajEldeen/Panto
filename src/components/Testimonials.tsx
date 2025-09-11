@@ -3,60 +3,17 @@
 import Image from "next/image";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation, Pagination } from "swiper/modules";
-
-const testimonials = [
-  {
-    id: 1,
-    name: "John Doe",
-    role: "CEO, TechVision",
-    image: "/images/customer-1.png",
-    review:
-      "Great service and support. The team went above and beyond to help us launch on time!",
-    bg: "/images/review-bg-1.png",
-  },
-  {
-    id: 2,
-    name: "Sarah Smith",
-    role: "Marketing Director, BrightMedia",
-    image: "/images/customer-2.png",
-    review:
-      "They really care about customers. Communication was smooth and results exceeded expectations.",
-    bg: "/images/review-bg-2.png",
-  },
-  {
-    id: 3,
-    name: "Ali Hassan",
-    role: "Product Manager, InnovateX",
-    image: "/images/customer-3.png",
-    review:
-      "Professional team and top-notch quality. Our product is more user-friendly than ever!",
-    bg: "/images/review-bg-1.png",
-  },
-  {
-    id: 4,
-    name: "Maria Gonzalez",
-    role: "Founder, GreenLife",
-    image: "/images/customer-1.png",
-    review:
-      "Working with them was a delight. They truly understood our brand vision and delivered beautifully.",
-    bg: "/images/review-bg-2.png",
-  },
-  {
-    id: 5,
-    name: "David Lee",
-    role: "CTO, Cloudify",
-    image: "/images/customer-2.png",
-    review:
-      "Fast, reliable, and creative. The experience was seamless from start to finish.",
-    bg: "/images/review-bg-1.png",
-  },
-];
+import { useLang } from "@/context/LanguageContext";
 
 function Testimonials() {
+  const { t, lang } = useLang();
+  const testimonials = t.testimonials.list;
   return (
     <section className="py-20 text-center dark:bg-gray-900" id="testimonials">
-      <h3 className="uppercase text-[#F6973F] text-sm">Testimonials</h3>
-      <p className="text-3xl dark:text-white">Our Client Reviews</p>
+      <h3 className="uppercase text-[#F6973F] text-sm">
+        {t.testimonials.title}
+      </h3>
+      <p className="text-3xl dark:text-white">{t.testimonials.paragraph}</p>
 
       <div className="mt-12">
         <Swiper
@@ -67,6 +24,7 @@ function Testimonials() {
           navigation
           pagination={{ clickable: true }}
           className="max-w-5xl mx-auto"
+          dir={lang === "ar" ? "rtl" : "ltr"}
           breakpoints={{
             0: { slidesPerView: 1 },
             640: { slidesPerView: 1 },

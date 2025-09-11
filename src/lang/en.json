@@ -1,0 +1,244 @@
+{
+  "navbar": {
+    "title": "Panto",
+    "home": "Home",
+    "about": "About",
+    "shop": "Shop",
+    "testimonials": "Testimonials",
+    "getStarted": "Get Started"
+  },
+  "hero": {
+    "title": "Make Your Interior More Minimalistic & Modern",
+    "description": "Turn your room with panto into a lot more minimalist and modern with ease and speed",
+    "getStarted": "Get Started"
+  },
+  "about": {
+    "title": "Why Choosing Us",
+    "infos": {
+      "info1": "The advantage of hiring a workspace with us is that gives you comfortable service and all-around facilities, which will make your experience more enjoyable, and productive.",
+      "info2": "You can get a workspace of the highest quality at an affordable price and still enjoy the facilities that are only here. We provide a variety of workspaces that can be adjusted to your needs, so you can choose the one that suits you best.",
+      "info3": "We provide many unique workspaces that you won't find anywhere else. With a variety of choices, you can choose the one that best suits your needs and preferences."
+    },
+    "labels": {
+      "label1": "Luxury facilities",
+      "label2": "Affordable Price",
+      "label3": "Comfortable Service"
+    }
+  },
+  "shop": {
+    "title": "Best Selling Products",
+    "categories": [
+      {
+        "label": "Chair",
+        "value": "chair",
+        "examples": [
+          {
+            "image": "/images/chair1.jpg",
+            "price": "$100",
+            "description": "A comfortable and stylish chair for your living room."
+          },
+          {
+            "image": "/images/chair2.jpg",
+            "price": "$120",
+            "description": "Modern ergonomic chair."
+          },
+          {
+            "image": "/images/chair3.jpg",
+            "price": "$90",
+            "description": "Comfortable office chair."
+          },
+          {
+            "image": "/images/chair4.jpg",
+            "price": "$110",
+            "description": "Stylish dining chair."
+          },
+          {
+            "image": "/images/chair5.jpg",
+            "price": "$130",
+            "description": "Elegant lounge chair."
+          }
+        ]
+      },
+      {
+        "label": "Beds",
+        "value": "bed",
+        "examples": [
+          {
+            "image": "/images/bed1.jpg",
+            "price": "$400",
+            "description": "Queen-sized bed with wooden frame."
+          },
+          {
+            "image": "/images/bed2.jpg",
+            "price": "$350",
+            "description": "Comfortable double bed with storage."
+          },
+          {
+            "image": "/images/bed3.jpg",
+            "price": "$500",
+            "description": "Luxury king-size bed with headboard."
+          },
+          {
+            "image": "/images/bed4.jpg",
+            "price": "$300",
+            "description": "Simple and modern single bed."
+          },
+          {
+            "image": "/images/bed5.jpg",
+            "price": "$450",
+            "description": "Bed with memory foam mattress."
+          }
+        ]
+      },
+      {
+        "label": "Sofa",
+        "value": "sofa",
+        "examples": [
+          {
+            "image": "/images/sofa1.jpg",
+            "price": "$600",
+            "description": "Comfortable 3-seater sofa."
+          },
+          {
+            "image": "/images/sofa2.jpg",
+            "price": "$750",
+            "description": "Modern sectional sofa."
+          },
+          {
+            "image": "/images/sofa3.jpg",
+            "price": "$500",
+            "description": "Compact 2-seater sofa."
+          },
+          {
+            "image": "/images/sofa4.jpg",
+            "price": "$800",
+            "description": "Luxury leather sofa."
+          },
+          {
+            "image": "/images/sofa5.jpg",
+            "price": "$650",
+            "description": "Fabric sofa with cushions."
+          }
+        ]
+      },
+      {
+        "label": "Lamp",
+        "value": "lamp",
+        "examples": [
+          {
+            "image": "/images/lamp1.jpg",
+            "price": "$50",
+            "description": "Modern desk lamp with adjustable arm."
+          },
+          {
+            "image": "/images/lamp2.jpg",
+            "price": "$70",
+            "description": "Stylish floor lamp for living room."
+          },
+          {
+            "image": "/images/lamp3.jpg",
+            "price": "$40",
+            "description": "Bedside table lamp with soft light."
+          },
+          {
+            "image": "/images/lamp4.jpg",
+            "price": "$60",
+            "description": "LED reading lamp."
+          },
+          {
+            "image": "/images/lamp5.jpg",
+            "price": "$55",
+            "description": "Decorative hanging lamp."
+          }
+        ]
+      }
+    ],
+    "price": "Price"
+  },
+  "preview": {
+    "heading1A": "Experiences",
+    "heading2A": "We Provide You The Best Experience",
+    "paragraphA": "You don't have to worry about the results because all of these interiors are made by people who are professionals in their fields with an elegant and lucurious style and with premium quatlity materials.",
+    "heading1B": "Materials",
+    "heading2B": "Very Serious Materials For Making Furniture",
+    "paragraphB": "Because Panto was serious about designing furniture for our environment, using a very expensive and famous capital but at a relatively low price"
+  },
+  "testimonials": {
+    "title": "Testimonials",
+    "paragraph": "Our Client Reviews",
+    "list": [
+      {
+        "id": 1,
+        "name": "John Doe",
+        "role": "CEO, TechVision",
+        "image": "/images/customer-1.jpg",
+        "review": "Great service and support. The team went above and beyond to help us launch on time!",
+        "bg": "/images/review-bg-1.png"
+      },
+      {
+        "id": 2,
+        "name": "Sarah Smith",
+        "role": "Marketing Director, BrightMedia",
+        "image": "/images/customer-2.jpg",
+        "review": "They really care about customers. Communication was smooth and results exceeded expectations.",
+        "bg": "/images/review-bg-2.png"
+      },
+      {
+        "id": 3,
+        "name": "Ali Hassan",
+        "role": "Product Manager, InnovateX",
+        "image": "/images/customer-3.jpg",
+        "review": "Professional team and top-notch quality. Our product is more user-friendly than ever!",
+        "bg": "/images/review-bg-1.png"
+      },
+      {
+        "id": 4,
+        "name": "Maria Gonzalez",
+        "role": "Founder, GreenLife",
+        "image": "/images/customer-1.jpg",
+        "review": "Working with them was a delight. They truly understood our brand vision and delivered beautifully.",
+        "bg": "/images/review-bg-2.png"
+      },
+      {
+        "id": 5,
+        "name": "David Lee",
+        "role": "CTO, Cloudify",
+        "image": "/images/customer-5.jpg",
+        "review": "Fast, reliable, and creative. The experience was seamless from start to finish.",
+        "bg": "/images/review-bg-1.png"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact Us",
+    "name": "Your Name",
+    "email": "Your Email",
+    "message": "Your Message",
+    "sendMessage": "Send Message"
+  },
+  "footer": {
+    "title": "Panto",
+    "paragraph": "The advantages of hiring a workspace with us is that it gives you comfortable service and all-around facilities.",
+    "service": {
+      "title": "service",
+      "li1": "Email Marketing",
+      "li2": "Campaigns",
+      "li3": "Branding"
+    },
+    "furniture": {
+      "title": "Furniture",
+      "li1": "Beds",
+      "li2": "Chair",
+      "li3": "All"
+    },
+    "socials": {
+      "title": "Follow Us",
+      "li1": "Facebook",
+      "li2": "Tiktok",
+      "li3": "Instagram"
+    },
+    "copyright": "Copyright © 2025 Panto. All rights reserved.",
+    "termsAndConditions": "Terms and Conditions",
+    "privacyPolicy": "Privacy Policy"
+  }
+}

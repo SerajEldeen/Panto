@@ -1,0 +1,244 @@
+{
+  "navbar": {
+    "title": "Panto",
+    "home": "الرئيسية",
+    "about": "من نحن",
+    "shop": "المتجر",
+    "testimonials": "آراء العملاء",
+    "getStarted": "ابدأ الآن"
+  },
+  "hero": {
+    "title": "اجعل ديكور منزلك أكثر عصرية وبساطة",
+    "description": "حوّل غرفتك مع بانتو لتصبح أكثر حداثة وبساطة بسهولة وسرعة",
+    "getStarted": "ابدأ الآن"
+  },
+  "about": {
+    "title": "لماذا تختارنا",
+    "infos": {
+      "info1": "ميزة الحصول على مساحة عمل معنا هي أننا نوفر لك خدمة مريحة ومرافق متكاملة، مما يجعل تجربتك أكثر متعة وإنتاجية.",
+      "info2": "يمكنك الحصول على مساحة عمل عالية الجودة بسعر مناسب، مع الاستفادة من المرافق التي لا تجدها إلا هنا. نحن نوفر مجموعة متنوعة من المساحات التي تناسب احتياجاتك، لتختار ما يلائمك.",
+      "info3": "نحن نوفر العديد من مساحات العمل الفريدة التي لن تجدها في أي مكان آخر. مع تنوع الخيارات يمكنك اختيار ما يناسب تفضيلاتك واحتياجاتك."
+    },
+    "labels": {
+      "label1": "مرافق فاخرة",
+      "label2": "سعر مناسب",
+      "label3": "خدمة مريحة"
+    }
+  },
+  "shop": {
+    "title": "أفضل المنتجات مبيعاً",
+    "categories": [
+      {
+        "label": "كرسي",
+        "value": "chair",
+        "examples": [
+          {
+            "image": "/images/chair1.jpg",
+            "price": "100$",
+            "description": "كرسي مريح وأنيق لغرفة المعيشة."
+          },
+          {
+            "image": "/images/chair2.jpg",
+            "price": "120$",
+            "description": "كرسي حديث مريح وعملي."
+          },
+          {
+            "image": "/images/chair3.jpg",
+            "price": "90$",
+            "description": "كرسي مكتب مريح."
+          },
+          {
+            "image": "/images/chair4.jpg",
+            "price": "110$",
+            "description": "كرسي طعام أنيق."
+          },
+          {
+            "image": "/images/chair5.jpg",
+            "price": "130$",
+            "description": "كرسي صالة فاخر."
+          }
+        ]
+      },
+      {
+        "label": "أسِرّة",
+        "value": "bed",
+        "examples": [
+          {
+            "image": "/images/bed1.jpg",
+            "price": "400$",
+            "description": "سرير كبير بإطار خشبي."
+          },
+          {
+            "image": "/images/bed2.jpg",
+            "price": "350$",
+            "description": "سرير مزدوج مريح مع مساحة تخزين."
+          },
+          {
+            "image": "/images/bed3.jpg",
+            "price": "500$",
+            "description": "سرير فاخر بحجم كينغ مع لوح خلفي."
+          },
+          {
+            "image": "/images/bed4.jpg",
+            "price": "300$",
+            "description": "سرير فردي بسيط وحديث."
+          },
+          {
+            "image": "/images/bed5.jpg",
+            "price": "450$",
+            "description": "سرير مع مرتبة إسفنجية ميموري."
+          }
+        ]
+      },
+      {
+        "label": "أريكة",
+        "value": "sofa",
+        "examples": [
+          {
+            "image": "/images/sofa1.jpg",
+            "price": "600$",
+            "description": "أريكة مريحة بثلاثة مقاعد."
+          },
+          {
+            "image": "/images/sofa2.jpg",
+            "price": "750$",
+            "description": "أريكة حديثة على شكل زاوية."
+          },
+          {
+            "image": "/images/sofa3.jpg",
+            "price": "500$",
+            "description": "أريكة صغيرة بمقعدين."
+          },
+          {
+            "image": "/images/sofa4.jpg",
+            "price": "800$",
+            "description": "أريكة جلدية فاخرة."
+          },
+          {
+            "image": "/images/sofa5.jpg",
+            "price": "650$",
+            "description": "أريكة قماشية مع وسائد."
+          }
+        ]
+      },
+      {
+        "label": "مصابيح",
+        "value": "lamp",
+        "examples": [
+          {
+            "image": "/images/lamp1.jpg",
+            "price": "50$",
+            "description": "مصباح مكتبي حديث بذراع متحرك."
+          },
+          {
+            "image": "/images/lamp2.jpg",
+            "price": "70$",
+            "description": "مصباح أرضي أنيق لغرفة المعيشة."
+          },
+          {
+            "image": "/images/lamp3.jpg",
+            "price": "40$",
+            "description": "مصباح طاولة جانبي بإضاءة ناعمة."
+          },
+          {
+            "image": "/images/lamp4.jpg",
+            "price": "60$",
+            "description": "مصباح قراءة LED."
+          },
+          {
+            "image": "/images/lamp5.jpg",
+            "price": "55$",
+            "description": "مصباح معلق ديكوري."
+          }
+        ]
+      }
+    ],
+    "price": "السعر"
+  },
+  "preview": {
+    "heading1A": "التجارب",
+    "heading2A": "نوفر لك أفضل تجربة",
+    "paragraphA": "لا داعي للقلق بشأن النتائج، فجميع هذه التصاميم الداخلية قام بها محترفون بخبرة عالية وبأسلوب أنيق وفاخر، وباستخدام خامات عالية الجودة.",
+    "heading1B": "المواد",
+    "heading2B": "مواد عالية الجودة لصناعة الأثاث",
+    "paragraphB": "لأن بانتو يهتم بتصميم الأثاث بما يتماشى مع بيئتنا، فقد استخدم خامات عالية الجودة بأسعار مناسبة."
+  },
+  "testimonials": {
+    "title": "آراء العملاء",
+    "paragraph": "تقييمات عملائنا",
+    "list": [
+      {
+        "id": 1,
+        "name": "جون دو",
+        "role": "المدير التنفيذي، TechVision",
+        "image": "/images/customer-1.png",
+        "review": "خدمة رائعة ودعم مميز. الفريق تجاوز توقعاتنا وساعدنا على الإطلاق في الوقت المحدد!",
+        "bg": "/images/review-bg-1.png"
+      },
+      {
+        "id": 2,
+        "name": "سارة سميث",
+        "role": "مديرة التسويق، BrightMedia",
+        "image": "/images/customer-2.png",
+        "review": "يهتمون بالعملاء حقاً. التواصل كان سهلاً والنتائج فاقت التوقعات.",
+        "bg": "/images/review-bg-2.png"
+      },
+      {
+        "id": 3,
+        "name": "علي حسن",
+        "role": "مدير المنتجات، InnovateX",
+        "image": "/images/customer-3.png",
+        "review": "فريق محترف وجودة عالية. منتجنا أصبح أكثر سهولة في الاستخدام من أي وقت مضى!",
+        "bg": "/images/review-bg-1.png"
+      },
+      {
+        "id": 4,
+        "name": "ماريا غونزاليس",
+        "role": "المؤسسة، GreenLife",
+        "image": "/images/customer-1.png",
+        "review": "العمل معهم كان ممتعاً. فهموا رؤيتنا للعلامة التجارية وقدموا نتائج رائعة.",
+        "bg": "/images/review-bg-2.png"
+      },
+      {
+        "id": 5,
+        "name": "ديفيد لي",
+        "role": "المدير التقني، Cloudify",
+        "image": "/images/customer-2.png",
+        "review": "سريعون، موثوقون، ومبدعون. التجربة كانت سلسة من البداية للنهاية.",
+        "bg": "/images/review-bg-1.png"
+      }
+    ]
+  },
+  "contact": {
+    "title": "اتصل بنا",
+    "name": "اسمك",
+    "email": "بريدك الإلكتروني",
+    "message": "رسالتك",
+    "sendMessage": "إرسال الرسالة"
+  },
+  "footer": {
+    "title": "بانتو",
+    "paragraph": "ميزة الحصول على مساحة عمل معنا هي أننا نوفر لك خدمة مريحة ومرافق متكاملة.",
+    "service": {
+      "title": "الخدمات",
+      "li1": "التسويق عبر البريد الإلكتروني",
+      "li2": "الحملات",
+      "li3": "العلامة التجارية"
+    },
+    "furniture": {
+      "title": "الأثاث",
+      "li1": "أسِرّة",
+      "li2": "كراسي",
+      "li3": "الكل"
+    },
+    "socials": {
+      "title": "تابعنا",
+      "li1": "فيسبوك",
+      "li2": "تيك توك",
+      "li3": "إنستغرام"
+    },
+    "copyright": "حقوق النشر © 2025 بانتو. جميع الحقوق محفوظة.",
+    "termsAndConditions": "الشروط والأحكام",
+    "privacyPolicy": "سياسة الخصوصية"
+  }
+}

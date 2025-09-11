@@ -1,6 +1,9 @@
+"use client";
 import Image from "next/image";
+import { useLang } from "@/context/LanguageContext";
 
 function Footer() {
+  const { t } = useLang();
   return (
     <footer className=" flex flex-col items-center justify-center bg-gray-50 dark:bg-gray-900">
       {/* Upper side */}
@@ -16,51 +19,60 @@ function Footer() {
               className="object-contain"
             />
             <h2 className="text-2xl font-bold text-gray-800 dark:text-white">
-              Panto
+              {t.footer.title}
             </h2>
           </div>
           <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
-            The advantages of hiring a workspace with us is that it gives you
-            comfortable service and all-around facilities.
+            {t.footer.paragraph}
           </p>
         </div>
 
         {/* Service */}
         <div>
           <h3 className="text-lg font-semibold text-amber-600 dark:text-amber-500 mb-3">
-            Service
+            {t.footer.service.title}
           </h3>
           <ul className="flex flex-col gap-2 text-gray-700 dark:text-gray-300">
             <li className="cursor-pointer hover:text-amber-600  ">
-              Email Marketing
+              {t.footer.service.li1}
             </li>
-            <li className="cursor-pointer hover:text-amber-600">Campaigns</li>
-            <li className="cursor-pointer hover:text-amber-600">Branding</li>
+            <li className="cursor-pointer hover:text-amber-600">
+              {t.footer.service.li2}
+            </li>
+            <li className="cursor-pointer hover:text-amber-600">
+              {t.footer.service.li3}
+            </li>
           </ul>
         </div>
 
         {/* Furniture */}
         <div>
           <h3 className="text-lg font-semibold text-amber-600 dark:text-amber-500 mb-3">
-            Furniture
+            {t.footer.furniture.title}
           </h3>
           <ul className="flex flex-col gap-2 text-gray-700 dark:text-gray-300">
-            <li className="cursor-pointer hover:text-amber-600">Beds</li>
-            <li className="cursor-pointer hover:text-amber-600">Chair</li>
-            <li className="cursor-pointer hover:text-amber-600">All</li>
+            <li className="cursor-pointer hover:text-amber-600">
+              {t.footer.furniture.li1}
+            </li>
+            <li className="cursor-pointer hover:text-amber-600">
+              {t.footer.furniture.li2}
+            </li>
+            <li className="cursor-pointer hover:text-amber-600">
+              {t.footer.furniture.li3}
+            </li>
           </ul>
         </div>
 
         {/* Socials */}
         <div>
           <h3 className="text-lg font-semibold text-amber-600 dark:text-amber-500 mb-3">
-            Follow Us
+            {t.footer.socials.title}
           </h3>
           <ul className="flex flex-col gap-3 text-gray-700 dark:text-gray-300">
             {[
-              { src: "/images/facebook.png", label: "Facebook" },
-              { src: "/images/tiktok.png", label: "Tiktok" },
-              { src: "/images/instagram.png", label: "Instagram" },
+              { src: "/images/facebook.png", label: t.footer.socials.li1 },
+              { src: "/images/tiktok.png", label: t.footer.socials.li2 },
+              { src: "/images/instagram.png", label: t.footer.socials.li3 },
             ].map((item, idx) => (
               <li
                 key={idx}
@@ -82,13 +94,13 @@ function Footer() {
 
       {/* Lower side */}
       <div className="flex flex-col sm:flex-row items-center justify-between w-full border-t border-gray-200 dark:border-gray-100 shadow-inner px-10 py-5 text-sm text-gray-600 gap-3">
-        <p className="dark:text-gray-400">© 2025 Panto. All rights reserved.</p>
+        <p className="dark:text-gray-400">{t.footer.copyright}</p>
         <div className="flex gap-6">
           <p className="cursor-pointer hover:text-amber-600 dark:text-gray-400">
-            Terms & Conditions
+            {t.footer.termsAndConditions}
           </p>
           <p className="cursor-pointer hover:text-amber-600 dark:text-gray-400">
-            Privacy Policy
+            {t.footer.privacyPolicy}
           </p>
         </div>
       </div>

@@ -2,8 +2,10 @@
 
 import { useState } from "react";
 import Image from "next/image";
+import { useLang } from "@/context/LanguageContext";
 
 export default function Contact() {
+  const { t } = useLang();
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -38,7 +40,7 @@ export default function Contact() {
           {/* Overlay */}
           <div className="absolute inset-0 bg-black/30 flex items-center justify-center">
             <h2 className="text-xl sm:text-3xl font-bold text-amber-600 dark:text-amber-500 drop-shadow-lg uppercase sm:tracking-[15px] tracking-[5px]">
-              Contact Us
+              {t.contact.title}
             </h2>
           </div>
         </div>
@@ -51,7 +53,7 @@ export default function Contact() {
           <input
             type="text"
             name="name"
-            placeholder="Your Name"
+            placeholder={t.contact.name}
             value={formData.name}
             onChange={handleChange}
             className="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-amber-600 outline-none dark:placeholder:text-gray-400 dark:text-gray-50"
@@ -59,14 +61,14 @@ export default function Contact() {
           <input
             type="email"
             name="email"
-            placeholder="Your Email"
+            placeholder={t.contact.email}
             value={formData.email}
             onChange={handleChange}
             className="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-amber-600 outline-none dark:placeholder:text-gray-400 dark:text-gray-50"
           />
           <textarea
             name="message"
-            placeholder="Your Message"
+            placeholder={t.contact.message}
             value={formData.message}
             onChange={handleChange}
             rows={5}
@@ -82,7 +84,7 @@ export default function Contact() {
     transition-colors duration-300 ease-in-out
   "
           >
-            Send Message
+            {t.contact.sendMessage}
           </button>
         </form>
       </div>

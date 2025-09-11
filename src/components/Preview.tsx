@@ -1,6 +1,8 @@
+"use client";
 import Image from "next/image";
-
+import { useLang } from "@/context/LanguageContext";
 function Preview() {
+  const { t } = useLang();
   return (
     <section className="py-20 px-5 dark:bg-gray-900">
       {/* Upper side */}
@@ -13,15 +15,14 @@ function Preview() {
           className="w-full h-auto rounded-lg shadow-lg"
         />
         <div className="flex flex-col gap-4  justify-start sm:items-baseline items-center max-w-lg">
-          <h3 className="text-lg text-amber-500 ">Experiences</h3>
+          <h3 className="text-lg text-amber-500 uppercase ">
+            {t.preview.heading1A}
+          </h3>
           <h2 className="text-3xl text-black  dark:text-white">
-            We Provide You The Best Experience
+            {t.preview.heading2A}
           </h2>
           <p className="text-gray-600 dark:text-gray-400">
-            You don&apos;t have to worry about the results because all of these
-            interiors are made by people who are professionals in their fields
-            with an elegant and lucurious style and with premium quatlity
-            materials.
+            {t.preview.paragraphA}
           </p>
         </div>
       </div>
@@ -29,15 +30,14 @@ function Preview() {
       {/* Lower side */}
       <div className="flex md:flex-row flex-col-reverse  items-center justify-center gap-6 pt-20">
         <div className="flex flex-col gap-4  justify-start sm:items-baseline items-center max-w-lg">
-          <h3 className="text-lg text-amber-500 ">Experiences</h3>
+          <h3 className="text-lg text-amber-500 uppercase ">
+            {t.preview.heading1B}
+          </h3>
           <h2 className="text-3xl text-black dark:text-white">
-            We Provide You The Best Experience
+            {t.preview.heading2B}
           </h2>
           <p className="text-gray-600 dark:text-gray-400">
-            You don&apos;t have to worry about the results because all of these
-            interiors are made by people who are professionals in their fields
-            with an elegant and lucurious style and with premium quatlity
-            materials.
+            {t.preview.paragraphB}
           </p>
         </div>
         <div className="flex gap-4">
